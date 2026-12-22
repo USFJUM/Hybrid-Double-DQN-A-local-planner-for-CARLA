@@ -6,13 +6,7 @@ how to get there.**
 
 ## How it works
 
-```
-CARLA waypoints ──> local graph ──> candidate goals ─┐
-                                                     ├─> Double DQN ──> goal + Q-values
-simulator objects ──> occupancy grid ────────────────┘                        │
-                                                                              v
-                            vehicle control <── PID path follower <── Q-guided A*
-```
+![Hybrid Double DQN and A* Architecture](architecture.png)
 
 1. **Local graph:** road waypoints and permitted lane changes around the vehicle.
 2. **Occupancy grid:** nearby objects, taken from simulator ground truth.
