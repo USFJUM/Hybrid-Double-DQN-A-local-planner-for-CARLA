@@ -1,0 +1,4 @@
+numpy
+torch
+pygame
+# carla: install the version that matches your simulator, e.g. pip install carla==0.9.15
