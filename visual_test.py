@@ -1,5 +1,3 @@
-"""Test a saved model. No training; the model is not changed.
-Run this file in VS Code and answer the questions in the terminal."""
 import sys
 from pathlib import Path
 
